@@ -1,0 +1,11 @@
+--- Verifying distribution alignment ---
+Generated samples mean: 4.4279
+Generated samples std: 1.3106
+Mean difference from target: 0.4279
+Std difference from target: 0.0606
+JS Divergence: 0.0831
+
+--- Verification Results ---
+Mean requirement: FAIL
+Std requirement: PASS
+JS Divergence requirement: FAIL
